@@ -29,7 +29,7 @@
 .container span::before{
     content: "";
     position: absolute;
-    background: url(https://i.ytimg.com/vi/e2Rq5jVMRjw/maxresdefault.jpg);;
+    background: url(https://i.ytimg.com/vi/e2Rq5jVMRjw/maxresdefault.jpg);
     background-position: center;
     background-attachment: fixed;
     background-size: cover;
